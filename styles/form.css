@@ -59,7 +59,7 @@ form,
   border: 1px solid var(--border);
   border-radius: 0.75rem;
   background: var(--paper);
-  box-shadow: 0 0.4rem 1.2rem rgb(23 42 51 / 10%);
+  box-shadow: 0 0.4rem 1.2rem #172a331a;
 }
 
 .form-field {

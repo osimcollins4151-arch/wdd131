@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <meta
+      name="description"
+      content="Search beginner-friendly resources for computer skills, internet use, online safety, and digital literacy."
+    >
+    <meta name="author" content="Collins Osim" >
+    <title>Learning Resources | ICT Learning Hub for Beginners</title>
+    <link rel="stylesheet" href="site.css" >
+    <script src="scripts/resources.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="ICT Learning Hub home">
+        <span class="brand-mark" aria-hidden="true">ICT</span>
+        <span class="brand-name">Learning Hub <small>for beginners</small></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="basics.html">ICT Basics</a></li>
+          <li><a href="tutorials.html">Tutorials</a></li>
+          <li><a href="resources.html" aria-current="page">Resources</a></li>
+          <li><a href="quiz.html">Quiz &amp; Feedback</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <header class="page-intro">
+        <p class="eyebrow">Learn from trusted guides</p>
+        <h1>Learning resources</h1>
+        <p>
+          Search and filter beginner-friendly guides for computer skills,
+          internet use, online safety, and digital literacy. Save useful links
+          to your favorites on this device.
+        </p>
+      </header>
+
+      <section class="section-block" aria-labelledby="resource-list-heading">
+        <div class="section-heading">
+          <h2 id="resource-list-heading">Explore resources</h2>
+          <p>Choose a category or search by topic. Favorite links are saved in this browser.</p>
+        </div>
+        <div class="resource-tools">
+          <div class="resource-search">
+            <label for="resource-search">Search resources</label>
+            <input id="resource-search" type="search" placeholder="Try “keyboard” or “password”" autocomplete="off" />
+          </div>
+          <div class="resource-filter">
+            <label for="category-filter">Filter by category</label>
+            <select id="category-filter">
+              <option value="all">All categories</option>
+              <option value="computer-skills">Basic computer skills</option>
+              <option value="internet-skills">Internet skills</option>
+              <option value="internet-safety">Internet safety</option>
+              <option value="digital-literacy">Digital literacy</option>
+            </select>
+          </div>
+          <label class="favorites-toggle">
+            <input id="favorites-only" type="checkbox" />
+            Show favorites only
+          </label>
+        </div>
+        <p id="resource-status" class="resource-status" role="status" aria-live="polite"></p>
+
+        <div class="resource-grid" id="resource-list">
+          <article class="resource-card" data-category="computer-skills">
+            <p class="eyebrow">Basic computer skills</p>
+            <h3>Computer Basics</h3>
+            <p>Learn about computer parts, using a mouse and keyboard, and working with files.</p>
+            <div class="resource-card-actions">
+              <a href="https://edu.gcfglobal.org/en/computerbasics/" target="_blank" rel="noopener noreferrer">Visit GCFGlobal <span aria-hidden="true">↗</span></a>
+              <button class="favorite-button" type="button" data-favorite-id="gcf-computer-basics" aria-pressed="false">☆ Save favorite</button>
+            </div>
+          </article>
+          <article class="resource-card" data-category="computer-skills">
+            <p class="eyebrow">Basic computer skills</p>
+            <h3>Typing Tutorial</h3>
+            <p>Practise keyboard skills and build typing accuracy with free lessons.</p>
+            <div class="resource-card-actions">
+              <a href="https://www.typing.com/student/lessons" target="_blank" rel="noopener noreferrer">Visit Typing.com <span aria-hidden="true">↗</span></a>
+              <button class="favorite-button" type="button" data-favorite-id="typing-lessons" aria-pressed="false">☆ Save favorite</button>
+            </div>
+          </article>
+          <article class="resource-card" data-category="computer-skills">
+            <p class="eyebrow">Basic computer skills</p>
+            <h3>Google Workspace Learning Center</h3>
+            <p>Find introductory guides for creating documents, spreadsheets, and presentations.</p>
+            <div class="resource-card-actions">
+              <a href="https://support.google.com/a/users/" target="_blank" rel="noopener noreferrer">Visit Google Workspace <span aria-hidden="true">↗</span></a>
+              <button class="favorite-button" type="button" data-favorite-id="google-workspace" aria-pressed="false">☆ Save favorite</button>
+            </div>
+          </article>
+          <article class="resource-card" data-category="internet-skills">
+            <p class="eyebrow">Internet skills</p>
+            <h3>How to Use the Internet</h3>
+            <p>Get started with websites, web addresses, browser tabs, and online searches.</p>
+            <div class="resource-card-actions">
+              <a href="https://edu.gcfglobal.org/en/internetbasics/" target="_blank" rel="noopener noreferrer">Visit GCFGlobal <span aria-hidden="true">↗</span></a>
+              <button class="favorite-button" type="button" data-favorite-id="gcf-internet-basics" aria-pressed="false">☆ Save favorite</button>
+            </div>
+          </article>
+          <article class="resource-card" data-category="internet-skills">
+            <p class="eyebrow">Internet skills</p>
+            <h3>Search Tips</h3>
+            <p>Learn how to phrase searches and use results to find relevant information.</p>
+            <div class="resource-card-actions">
+              <a href="https://support.google.com/websearch/answer/134479?hl=en" target="_blank" rel="noopener noreferrer">Visit Google Search Help <span aria-hidden="true">↗</span></a>
+              <button class="favorite-button" type="button" data-favorite-id="google-search-tips" aria-pressed="false">☆ Save favorite</button>
+            </div>
+          </article>
+          <article class="resource-card" data-category="internet-skills">
+            <p class="eyebrow">Internet skills</p>
+            <h3>Download Files Safely</h3>
+            <p>Review practical steps for choosing trusted sources and handling downloaded files carefully.</p>
+            <div class="resource-card-actions">
+              <a href="https://consumer.ftc.gov/articles/how-recognize-remove-avoid-malware" target="_blank" rel="noopener noreferrer">Visit the FTC <span aria-hidden="true">↗</span></a>
+              <button class="favorite-button" type="button" data-favorite-id="ftc-download-safety" aria-pressed="false">☆ Save favorite</button>
+            </div>
+          </article>
+          <article class="resource-card" data-category="internet-safety">
+            <p class="eyebrow">Internet safety</p>
+            <h3>Secure Our World</h3>
+            <p>Learn everyday habits for stronger passwords, multifactor authentication, and updates.</p>
+            <div class="resource-card-actions">
+              <a href="https://www.cisa.gov/secure-our-world" target="_blank" rel="noopener noreferrer">Visit CISA <span aria-hidden="true">↗</span></a>
+              <button class="favorite-button" type="button" data-favorite-id="cisa-secure-world" aria-pressed="false">☆ Save favorite</button>
+            </div>
+          </article>
+          <article class="resource-card" data-category="internet-safety">
+            <p class="eyebrow">Internet safety</p>
+            <h3>Recognize and Avoid Phishing</h3>
+            <p>Understand warning signs of suspicious messages and what to do if one reaches you.</p>
+            <div class="resource-card-actions">
+              <a href="https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams" target="_blank" rel="noopener noreferrer">Visit the FTC <span aria-hidden="true">↗</span></a>
+              <button class="favorite-button" type="button" data-favorite-id="ftc-phishing" aria-pressed="false">☆ Save favorite</button>
+            </div>
+          </article>
+          <article class="resource-card" data-category="internet-safety">
+            <p class="eyebrow">Internet safety</p>
+            <h3>Privacy and Security on Social Media</h3>
+            <p>Review privacy settings and think carefully about what you share online.</p>
+            <div class="resource-card-actions">
+              <a href="https://consumer.ftc.gov/articles/how-protect-your-privacy-online" target="_blank" rel="noopener noreferrer">Visit the FTC <span aria-hidden="true">↗</span></a>
+              <button class="favorite-button" type="button" data-favorite-id="ftc-privacy" aria-pressed="false">☆ Save favorite</button>
+            </div>
+          </article>
+          <article class="resource-card" data-category="digital-literacy">
+            <p class="eyebrow">Digital literacy</p>
+            <h3>Evaluating Information Online</h3>
+            <p>Use lateral reading and check evidence, authorship, and context when reviewing a claim.</p>
+            <div class="resource-card-actions">
+              <a href="https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/guides/" target="_blank" rel="noopener noreferrer">Visit the Library of Congress <span aria-hidden="true">↗</span></a>
+              <button class="favorite-button" type="button" data-favorite-id="loc-evaluation" aria-pressed="false">☆ Save favorite</button>
+            </div>
+          </article>
+          <article class="resource-card" data-category="digital-literacy">
+            <p class="eyebrow">Digital literacy</p>
+            <h3>Media Literacy</h3>
+            <p>Explore ways to question, understand, and respond thoughtfully to media messages.</p>
+            <div class="resource-card-actions">
+              <a href="https://www.commonsense.org/education/digital-citizenship" target="_blank" rel="noopener noreferrer">Visit Common Sense Education <span aria-hidden="true">↗</span></a>
+              <button class="favorite-button" type="button" data-favorite-id="common-sense-media" aria-pressed="false">☆ Save favorite</button>
+            </div>
+          </article>
+          <article class="resource-card" data-category="digital-literacy">
+            <p class="eyebrow">Digital literacy</p>
+            <h3>Digital Citizenship</h3>
+            <p>Learn about respectful participation, digital footprints, and responsible online behavior.</p>
+            <div class="resource-card-actions">
+              <a href="https://www.commonsense.org/education/digital-citizenship" target="_blank" rel="noopener noreferrer">Visit Common Sense Education <span aria-hidden="true">↗</span></a>
+              <button class="favorite-button" type="button" data-favorite-id="digital-citizenship" aria-pressed="false">☆ Save favorite</button>
+            </div>
+          </article>
+        </div>
+        <p id="no-resources" class="empty-state" hidden>No resources match those filters. Try another search or category.</p>
+      </section>
+
+      <section class="section-block request-section" aria-labelledby="request-heading">
+        <div class="section-heading">
+          <p class="eyebrow">Help us grow the collection</p>
+          <h2 id="request-heading">Request a learning resource</h2>
+          <p>Tell us what would help you learn. This demo saves your request in this browser only; it is not sent to us.</p>
+        </div>
+        <form id="resource-request-form" class="request-form">
+          <label for="request-name">Full name</label>
+          <input id="request-name" name="name" type="text" autocomplete="name" maxlength="100" required />
+
+          <label for="request-email">Email</label>
+          <input id="request-email" name="email" type="email" autocomplete="email" maxlength="254" required />
+
+          <label for="request-topic">Topic of interest</label>
+          <select id="request-topic" name="topic" required>
+            <option value="">Choose a topic</option>
+            <option value="computer-skills">Basic computer skills</option>
+            <option value="internet-skills">Internet skills</option>
+            <option value="internet-safety">Internet safety</option>
+            <option value="digital-literacy">Digital literacy</option>
+            <option value="other">Another topic</option>
+          </select>
+
+          <label for="request-comments">Comments</label>
+          <textarea id="request-comments" name="comments" rows="5" maxlength="500" aria-describedby="request-help"></textarea>
+          <small id="request-help">Do not include passwords or sensitive personal information. Maximum 500 characters.</small>
+
+          <button class="button button-primary" type="submit">Save resource request</button>
+        </form>
+        <p id="request-status" class="form-message" role="status" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="index.html">ICT Learning Hub for Beginners</a>
+      <p>Friendly computer learning, one useful skill at a time.</p>
+      <ul class="footer-links">
+        <li><a href="basics.html">ICT Basics</a></li>
+        <li><a href="tutorials.html">Tutorials</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="quiz.html">Quiz &amp; Feedback</a></li>
+        <li><a href="references.html">References</a></li>
+        <li><a href="siteplan.html">Site plan</a></li>
+      </ul>
+      <p class="copyright">© 2026 Collins Osim</p>
+    </footer>
+  </body>
+</html>
